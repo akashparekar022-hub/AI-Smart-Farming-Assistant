@@ -1,6 +1,7 @@
+
 streamlit
-tensorflow==2.22.1
-numpy==2.0.2
+tensorflow==2.16.2
+numpy==1.26.4
 pandas
 requests
 Pillow
